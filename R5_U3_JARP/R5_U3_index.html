@@ -1,0 +1,58 @@
+<!--
+R5. Crear un lector de noticias utilizando AJAX y JSON en JavaScript
+Nombre completo 
+Jose Alejandro Rivera Perez
+Matrícula
+24010284
+Fecha de elaboración
+15 de diciembre del 2026
+Nombre del Módulo
+Programacion web del lado del cliente  
+Nombre del Asesor
+José Guadalupe Jimenez García
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal de noticias actualizado mediante una API gratuita.">
+  <title>Portal de noticias</title>
+  <link rel="stylesheet" href="./css/R5_U3_estilo.css">
+  <script src="./js/R5_U3_logica.js" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor encabezado-contenido">
+      <div>
+        <p class="sobre-titulo">INFORMACIÓN ACTUALIZADA</p>
+        <h1>Portal de noticias</h1>
+        <p class="subtitulo">Las noticias más recientes de tecnología y actualidad.</p>
+      </div>
+      <button id="btnActualizar" class="boton-actualizar" type="button">
+        <span aria-hidden="true">↻</span> Actualizar noticias
+      </button>
+    </div>
+  </header>
+
+  <main class="contenedor principal">
+    <section aria-labelledby="tituloNoticias">
+      <div class="seccion-encabezado">
+        <div>
+          <p class="sobre-titulo">ÚLTIMAS PUBLICACIONES</p>
+          <h2 id="tituloNoticias">Noticias recientes</h2>
+        </div>
+        <span id="estadoActualizacion" class="estado" aria-live="polite">Preparando noticias…</span>
+      </div>
+
+      <div id="areaNoticias" class="rejilla-noticias" aria-live="polite">
+        <p class="mensaje">Cargando noticias…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Noticias obtenidas mediante <a href="https://hn.algolia.com/api" target="_blank" rel="noopener noreferrer">Hacker News Search API</a>.</p>
+  </footer>
+</body>
+</html>

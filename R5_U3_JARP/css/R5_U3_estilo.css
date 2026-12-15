@@ -1,0 +1,187 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #202938;
+  background: #f3f5f8;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.contenedor {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+.encabezado {
+  background: #172b4d;
+  color: white;
+  padding: 42px 0;
+}
+
+.encabezado-contenido,
+.seccion-encabezado {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+}
+
+.sobre-titulo {
+  margin: 0 0 9px;
+  color: #75c7e8;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+h1, h2, p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 8px;
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.subtitulo {
+  margin-bottom: 0;
+  color: #d7e2f0;
+}
+
+.boton-actualizar {
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 17px;
+  background: #27a6cf;
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.boton-actualizar:hover {
+  background: #1689b0;
+}
+
+.boton-actualizar:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.boton-actualizar span {
+  margin-right: 5px;
+  font-size: 1.2rem;
+}
+
+.principal {
+  min-height: 65vh;
+  padding-top: 38px;
+  padding-bottom: 50px;
+}
+
+.seccion-encabezado {
+  margin-bottom: 22px;
+}
+
+.seccion-encabezado .sobre-titulo {
+  color: #1689b0;
+}
+
+h2 {
+  margin-bottom: 0;
+  font-size: 1.7rem;
+}
+
+.estado {
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.rejilla-noticias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 19px;
+}
+
+.tarjeta-noticia {
+  display: flex;
+  flex-direction: column;
+  min-height: 205px;
+  padding: 22px;
+  border: 1px solid #e1e7ef;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 4px 14px rgb(25 45 75 / 5%);
+}
+
+.tarjeta-noticia h3 {
+  margin: 0 0 12px;
+  font-size: 1.1rem;
+  line-height: 1.45;
+}
+
+.tarjeta-noticia h3 a {
+  color: #172b4d;
+  text-decoration: none;
+}
+
+.tarjeta-noticia h3 a:hover {
+  color: #1689b0;
+  text-decoration: underline;
+}
+
+.detalles {
+  margin-top: auto;
+  padding-top: 14px;
+  color: #718096;
+  font-size: 0.82rem;
+}
+
+.mensaje {
+  grid-column: 1 / -1;
+  padding: 25px;
+  border-radius: 10px;
+  background: white;
+  color: #526174;
+  text-align: center;
+}
+
+.mensaje.error {
+  color: #a52828;
+  background: #fff0f0;
+}
+
+.pie {
+  padding: 22px;
+  background: #e8edf3;
+  color: #526174;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.pie p {
+  margin: 0;
+}
+
+.pie a {
+  color: #176b91;
+}
+
+@media (max-width: 650px) {
+  .encabezado-contenido,
+  .seccion-encabezado {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .boton-actualizar {
+    width: 100%;
+  }
+}
